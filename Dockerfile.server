@@ -1,0 +1,4 @@
+FROM prefecthq/prefect:3-latest
+
+# Instala o driver assíncrono do PostgreSQL
+RUN pip install --no-cache-dir asyncpg
